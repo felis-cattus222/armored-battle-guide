@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://felis-cattus222.github.io/armored-battle-guide/sitemap.xml
