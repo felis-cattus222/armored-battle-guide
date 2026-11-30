@@ -21,4 +21,8 @@ footer{border-top:1px solid var(--line);padding:40px 6vw;font-size:13px;color:va
 .pr{border:1px solid var(--accent);padding:4px 10px;font-size:11px;display:inline-block;margin:20px 0 8px}
 .btn{display:inline-block;border:1px solid var(--accent);padding:12px 24px;color:var(--accent)} .btn:hover{background:var(--accent);color:#fff}
 table{width:100%;border-collapse:collapse}td,th{border:1px solid var(--line);padding:10px;text-align:left}
+.faq details{border:1px solid var(--line);background:#fffdf8;padding:14px 20px;margin:10px 0}
+.faq summary{font-family:'Shippori Mincho',serif;font-weight:700;letter-spacing:.06em;cursor:pointer;color:var(--main)}
+.faq summary:hover{color:var(--accent)}
+.faq details p{margin:.8em 0 .2em}
 @media(max-width:800px){.hero{grid-template-columns:1fr}.c1,.c2,.c3,.c4{grid-column:span 12}}
